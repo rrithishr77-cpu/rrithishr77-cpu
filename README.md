@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Rithish R 👋</h1>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=7AA2F7&background=1A1B26&center=true&vCenter=true&width=520&height=70&lines=Hi%2C+I'm+Rithish+R+%F0%9F%91%8B;AI%2FML+%26+Data+Science+Student;Building+End-to-End+ML+Systems" alt="Typing SVG" />
+</p>
 <p align="center">
   <b>AI/ML Student · Data Science · ML Engineering · GenAI</b><br/>
   Building end-to-end machine learning systems, from data pipeline to production API.
